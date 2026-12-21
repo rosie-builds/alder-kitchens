@@ -1,0 +1,92 @@
+.areas {
+  border-top: 1px solid var(--line);
+}
+
+.areas__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(26px, 5vw, 70px);
+  align-items: center;
+}
+
+.areas__title { margin-top: 16px; max-width: 16ch; }
+.areas__copy .lede { margin-top: 18px; max-width: 40ch; }
+
+.areas__list {
+  margin-top: clamp(22px, 3vw, 34px);
+  border-top: 1px solid var(--line);
+}
+
+.area { border-bottom: 1px solid var(--line); }
+
+.area__link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 4px;
+  transition: padding 0.45s var(--ease), background-color 0.45s var(--ease);
+}
+
+.area--on .area__link { padding-left: 10px; }
+
+.area__link img {
+  width: 46px;
+  height: 46px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex: none;
+  filter: saturate(0.92);
+  transition: filter 0.4s var(--ease), transform 0.5s var(--ease);
+}
+
+.area--on .area__link img { filter: none; transform: scale(1.04); }
+
+.area__text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+
+.area__name { font-family: var(--serif); font-size: 1.12rem; }
+
+.area__note {
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+}
+
+.area__link .ico { margin-left: auto; color: var(--ink-faint); transition: color 0.4s var(--ease), transform 0.4s var(--ease); }
+.area--on .area__link .ico { color: var(--ink); transform: translateX(2px); }
+
+.areas__more { margin-top: 22px; }
+
+.areas__map {
+  width: 100%;
+  max-width: 430px;
+  margin-left: auto;
+}
+
+.areas__map svg {
+  width: 100%;
+  height: auto;
+  border-radius: var(--r-lg);
+  display: block;
+}
+
+.areas__mapNote {
+  margin-top: 12px;
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  text-align: right;
+}
+
+.pin circle,
+.pin text { transition: opacity 0.4s var(--ease); }
+
+.pin text { opacity: 0.55; letter-spacing: 0.14em; font-size: 10px; }
+.pin--on text { opacity: 1; }
+
+@media (max-width: 900px) {
+  .areas__grid { grid-template-columns: 1fr; }
+  .areas__map { order: -1; max-width: none; margin: 0; }
+  .areas__mapNote { text-align: left; }
+  .areas__title { max-width: 14ch; }
+}

@@ -1,0 +1,10 @@
+import puppeteer from 'puppeteer-core'
+const b = await puppeteer.connect({ browserURL: 'http://127.0.0.1:9222', defaultViewport: null })
+const pages = await b.pages()
+const page = pages[0] || (await b.newPage())
+await page.setViewport({ width: 1440, height: 900, deviceScaleFactor: 1 })
+await page.goto('http://127.0.0.1:4173/', { waitUntil: 'load', timeout: 20000 })
+await new Promise(r => setTimeout(r, 1500))
+await page.screenshot({ path: '/tmp/ct.png' })
+console.log('ok', await page.title())
+b.disconnect()
