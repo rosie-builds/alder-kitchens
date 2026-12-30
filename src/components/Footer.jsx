@@ -33,19 +33,11 @@ export default function Footer({ onBook }) {
             </p>
           </div>
 
-          <div className="foot__col">
-            <h3>Studio</h3>
-            <p>
-              14 Glyde Street
-              <br />
-              Mosman Park WA 6012
+          <div className="foot__col foot__col--demo">
+            <h3>Sample contact</h3>
+            <p className="foot__demoNote">
+              Demo content only. No real contact details are listed.
             </p>
-            <p>
-              <a href="tel:+61861000008">(08) 6100 008</a>
-              <br />
-              <a href="mailto:hello@alder.studio">hello@alder.studio</a>
-            </p>
-            <p className="foot__hours">Mon – Fri, 8am – 4pm</p>
           </div>
 
           <div className="foot__col">

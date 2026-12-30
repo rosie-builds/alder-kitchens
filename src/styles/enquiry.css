@@ -24,6 +24,17 @@
 
 .enq__aside a { border-bottom: 1px solid var(--line-strong); }
 
+.enq__demoNote {
+  margin-top: 22px;
+  display: inline-block;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 0.78rem;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
 .enq__panel {
   background: var(--paper);
   border: 1px solid var(--line);

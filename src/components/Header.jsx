@@ -39,10 +39,9 @@ export default function Header({ onBook }) {
           </nav>
 
           <div className="hdr__actions">
-            <a className="hdr__phone" href="tel:+61861000008">
-              <Phone />
-              <span>(08) 6100 008</span>
-            </a>
+            <span className="hdr__sample" role="note">
+              Demo contact
+            </span>
             <button className="btn btn--dark btn--sm hdr__cta" onClick={onBook}>
               Book a consultation
             </button>
@@ -74,9 +73,9 @@ export default function Header({ onBook }) {
           ))}
         </nav>
         <div className="drawer__foot">
-          <a className="drawer__phone" href="tel:+61861000008">
-            <Phone size={14} /> (08) 6100 008
-          </a>
+          <p className="drawer__sample" role="note">
+            Sample content only. No real contact details are listed.
+          </p>
           <button
             className="btn btn--dark"
             onClick={() => {
@@ -86,11 +85,6 @@ export default function Header({ onBook }) {
           >
             Book a free consultation
           </button>
-          <p className="drawer__addr">
-            14 Glyde Street, Mosman Park WA 6012
-            <br />
-            Mon to Fri, 8am – 4pm
-          </p>
         </div>
       </div>
     </>

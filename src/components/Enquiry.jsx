@@ -46,9 +46,8 @@ export default function Enquiry() {
             Tell us roughly what you have in mind. We reply within one working day with next
             steps, not a sales call.
           </p>
-          <p className="enq__aside reveal">
-            Prefer to talk? Call <a href="tel:+61861000008">(08) 6100 008</a>, Monday to Friday,
-            8am – 4pm.
+          <p className="enq__demoNote reveal" role="note">
+            Sample content only. No real contact details are listed.
           </p>
         </div>
 

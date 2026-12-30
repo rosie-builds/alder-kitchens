@@ -96,6 +96,27 @@
 
 .hdr__phone:hover { color: var(--ink); }
 
+.hdr__sample {
+  display: inline-block;
+  padding: 8px 11px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--pill);
+  font-size: 0.62rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.drawer__sample {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 0.78rem;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
 .hdr__burger {
   display: none;
   width: 40px;

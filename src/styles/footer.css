@@ -59,6 +59,7 @@
 
 .foot__col p + p { margin-top: 12px; }
 .foot__hours { opacity: 0.7; }
+.foot__demoNote { color: var(--brown-soft); }
 
 .brand--foot { color: var(--cream); margin-bottom: 16px; }
 .brand--foot .brand__sub { color: rgba(246, 242, 236, 0.5); }
